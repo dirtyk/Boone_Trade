@@ -8,10 +8,8 @@
 //
 // Discovery: Yahoo's article slugs end in a numeric id that changes every
 // week, so we scan a few index pages (Boone's author page, fantasy news) for
-// links shaped like
-//   /fantasy/article/<year>-trade-value-charts--justin-boones-fantasy-football-
-//     <position>-breakdown-for-week-<N>-<id>.html
-// keep the highest week, then also read the "Trade Value Charts" link list on
+// links to his rest-of-season position articles (see LINK_RE for the slug
+// formats), keep the highest week, then also read the "Trade Value Charts" link list on
 // one of those articles to fill in any position the index pages missed.
 //
 // Exits non-zero (failing the GitHub Action) if a position can't be found or
@@ -41,8 +39,25 @@ const SLUG_TO_POS = {
 };
 const POSITIONS = ['QB', 'RB', 'WR', 'TE'];
 
-const LINK_RE =
-  /\/fantasy\/article\/(\d{4})-trade-value-charts--justin-boones-fantasy-football-(quarterback|running-back|wide-receiver|tight-end)-breakdown-for-week-(\d+)-(\d+)\.html/g;
+// Yahoo has used two slug formats:
+//   through Week 12 (2026): <year>-trade-value-charts--justin-boones-fantasy-football-<pos>-breakdown-for-week-<N>-<id>.html
+//   from Week 13 (2026):    fantasy-football-justin-boones-rest-of-season-<pos>-rankings-for-week-<N>-<id>.html
+// The newer one has no year, so the season is inferred from today's date.
+const POS_ALT = '(quarterback|running-back|wide-receiver|tight-end)';
+const LINK_RE = new RegExp(
+  '\\/fantasy\\/articles?\\/(?:' +
+    `(\\d{4})-trade-value-charts--justin-boones-fantasy-football-${POS_ALT}-breakdown-for-week-(\\d+)` +
+    '|' +
+    `fantasy-football-justin-boones-rest-of-season-${POS_ALT}-rankings-for-week-(\\d+)` +
+    ')-(\\d+)\\.html',
+  'g'
+);
+
+// NFL season year: Jan/Feb games belong to the previous year's season.
+function currentSeason() {
+  const now = new Date();
+  return now.getUTCMonth() < 2 ? now.getUTCFullYear() - 1 : now.getUTCFullYear();
+}
 
 async function fetchHtml(url) {
   const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT, Accept: 'text/html' } });
@@ -55,9 +70,9 @@ function findChartLinks(html) {
   const found = [];
   for (const m of html.matchAll(LINK_RE)) {
     found.push({
-      pos: SLUG_TO_POS[m[2]],
-      year: Number(m[1]),
-      week: Number(m[3]),
+      pos: SLUG_TO_POS[m[2] || m[4]],
+      year: m[1] ? Number(m[1]) : currentSeason(),
+      week: Number(m[3] || m[5]),
       url: BASE + m[0],
     });
   }
