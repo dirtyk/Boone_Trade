@@ -1,12 +1,12 @@
 {
   "season": 2026,
-  "week": 14,
-  "updated": "2026-12-09T19:01:43.000Z",
+  "week": 15,
+  "updated": "2026-12-16T17:06:29.000Z",
   "sources": {
-    "QB": "https://sports.yahoo.com/fantasy/article/fantasy-football-justin-boones-rest-of-season-quarterback-rankings-for-week-14-190143802.html",
-    "RB": "https://sports.yahoo.com/fantasy/article/fantasy-football-justin-boones-rest-of-season-running-back-rankings-for-week-14-190141602.html",
-    "WR": "https://sports.yahoo.com/fantasy/article/fantasy-football-justin-boones-rest-of-season-wide-receiver-rankings-for-week-14-190138206.html",
-    "TE": "https://sports.yahoo.com/fantasy/article/fantasy-football-justin-boones-rest-of-season-tight-end-rankings-for-week-14-190133243.html"
+    "QB": "https://sports.yahoo.com/fantasy/article/fantasy-football-justin-boones-rest-of-season-quarterback-rankings-for-week-15-170343487.html",
+    "RB": "https://sports.yahoo.com/fantasy/article/fantasy-football-justin-boones-rest-of-season-running-back-rankings-for-week-15-170341294.html",
+    "WR": "https://sports.yahoo.com/fantasy/article/fantasy-football-justin-boones-rest-of-season-wide-receiver-rankings-for-week-15-170338704.html",
+    "TE": "https://sports.yahoo.com/fantasy/article/fantasy-football-justin-boones-rest-of-season-tight-end-rankings-for-week-15-170336260.html"
   },
   "players": [
     {
@@ -37,13 +37,13 @@
       "qb2": 91
     },
     {
-      "name": "Patrick Mahomes II",
-      "key": "patrick mahomes",
+      "name": "Jordan Love",
+      "key": "jordan love",
       "pos": "QB",
       "half": null,
       "ppr": null,
-      "qb1": 30,
-      "qb2": 82
+      "qb1": 28,
+      "qb2": 79
     },
     {
       "name": "Caleb Williams",
@@ -55,22 +55,13 @@
       "qb2": 76
     },
     {
-      "name": "Jordan Love",
-      "key": "jordan love",
+      "name": "Patrick Mahomes II",
+      "key": "patrick mahomes",
       "pos": "QB",
       "half": null,
       "ppr": null,
-      "qb1": 23,
-      "qb2": 74
-    },
-    {
-      "name": "C.J. Stroud",
-      "key": "cj stroud",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 23,
-      "qb2": 74
+      "qb1": 24,
+      "qb2": 75
     },
     {
       "name": "Cam Ward",
@@ -78,12 +69,12 @@
       "pos": "QB",
       "half": null,
       "ppr": null,
-      "qb1": 20,
-      "qb2": 69
+      "qb1": 22,
+      "qb2": 71
     },
     {
-      "name": "Dak Prescott",
-      "key": "dak prescott",
+      "name": "C.J. Stroud",
+      "key": "cj stroud",
       "pos": "QB",
       "half": null,
       "ppr": null,
@@ -91,8 +82,8 @@
       "qb2": 68
     },
     {
-      "name": "Trevor Lawrence",
-      "key": "trevor lawrence",
+      "name": "Jared Goff",
+      "key": "jared goff",
       "pos": "QB",
       "half": null,
       "ppr": null,
@@ -100,13 +91,31 @@
       "qb2": 67
     },
     {
-      "name": "Jared Goff",
-      "key": "jared goff",
+      "name": "Dak Prescott",
+      "key": "dak prescott",
       "pos": "QB",
       "half": null,
       "ppr": null,
-      "qb1": 15,
-      "qb2": 62
+      "qb1": 18,
+      "qb2": 67
+    },
+    {
+      "name": "Anthony Richardson Sr.",
+      "key": "anthony richardson",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 17,
+      "qb2": 65
+    },
+    {
+      "name": "Trevor Lawrence",
+      "key": "trevor lawrence",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 16,
+      "qb2": 64
     },
     {
       "name": "Jayden Daniels",
@@ -118,8 +127,8 @@
       "qb2": 56
     },
     {
-      "name": "Kirk Cousins",
-      "key": "kirk cousins",
+      "name": "Bryce Young",
+      "key": "bryce young",
       "pos": "QB",
       "half": null,
       "ppr": null,
@@ -127,76 +136,13 @@
       "qb2": 52
     },
     {
-      "name": "Fernando Mendoza",
-      "key": "fernando mendoza",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 10,
-      "qb2": 50
-    },
-    {
-      "name": "Anthony Richardson Sr.",
-      "key": "anthony richardson",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 10,
-      "qb2": 50
-    },
-    {
-      "name": "Bryce Young",
-      "key": "bryce young",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 9,
-      "qb2": 49
-    },
-    {
       "name": "Shedeur Sanders",
       "key": "shedeur sanders",
       "pos": "QB",
       "half": null,
       "ppr": null,
-      "qb1": 7,
-      "qb2": 45
-    },
-    {
-      "name": "Bo Nix",
-      "key": "bo nix",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 6,
-      "qb2": 43
-    },
-    {
-      "name": "J.J. McCarthy",
-      "key": "jj mccarthy",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 5,
-      "qb2": 40
-    },
-    {
-      "name": "Matthew Stafford",
-      "key": "matthew stafford",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 4,
-      "qb2": 38
-    },
-    {
-      "name": "Joe Milton III",
-      "key": "joe milton",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 3,
-      "qb2": 35
+      "qb1": 10,
+      "qb2": 50
     },
     {
       "name": "Baker Mayfield",
@@ -204,26 +150,44 @@
       "pos": "QB",
       "half": null,
       "ppr": null,
-      "qb1": 2,
-      "qb2": 33
+      "qb1": 9,
+      "qb2": 48
     },
     {
-      "name": "Malik Willis",
-      "key": "malik willis",
+      "name": "Justin Herbert",
+      "key": "justin herbert",
       "pos": "QB",
       "half": null,
       "ppr": null,
-      "qb1": 2,
-      "qb2": 32
+      "qb1": 8,
+      "qb2": 46
     },
     {
-      "name": "Geno Smith",
-      "key": "geno smith",
+      "name": "Kirk Cousins",
+      "key": "kirk cousins",
       "pos": "QB",
       "half": null,
       "ppr": null,
-      "qb1": 1,
-      "qb2": 28
+      "qb1": 6,
+      "qb2": 43
+    },
+    {
+      "name": "Fernando Mendoza",
+      "key": "fernando mendoza",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 6,
+      "qb2": 43
+    },
+    {
+      "name": "Bo Nix",
+      "key": "bo nix",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 4,
+      "qb2": 38
     },
     {
       "name": "Sam Darnold",
@@ -231,8 +195,53 @@
       "pos": "QB",
       "half": null,
       "ppr": null,
-      "qb1": 0,
-      "qb2": 26
+      "qb1": 3,
+      "qb2": 35
+    },
+    {
+      "name": "Geno Smith",
+      "key": "geno smith",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 2,
+      "qb2": 34
+    },
+    {
+      "name": "J.J. McCarthy",
+      "key": "jj mccarthy",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 2,
+      "qb2": 34
+    },
+    {
+      "name": "Spencer Rattler",
+      "key": "spencer rattler",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 1,
+      "qb2": 32
+    },
+    {
+      "name": "Matthew Stafford",
+      "key": "matthew stafford",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 1,
+      "qb2": 32
+    },
+    {
+      "name": "Malik Willis",
+      "key": "malik willis",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 1,
+      "qb2": 30
     },
     {
       "name": "Jacoby Brissett",
@@ -244,31 +253,13 @@
       "qb2": 25
     },
     {
-      "name": "Justin Herbert",
-      "key": "justin herbert",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 0,
-      "qb2": 25
-    },
-    {
-      "name": "Tommy DeVito",
-      "key": "tommy devito",
+      "name": "Joe Milton III",
+      "key": "joe milton",
       "pos": "QB",
       "half": null,
       "ppr": null,
       "qb1": 0,
       "qb2": 20
-    },
-    {
-      "name": "Spencer Rattler",
-      "key": "spencer rattler",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 0,
-      "qb2": 19
     },
     {
       "name": "Carson Beck",
@@ -277,7 +268,16 @@
       "half": null,
       "ppr": null,
       "qb1": 0,
-      "qb2": 17
+      "qb2": 19
+    },
+    {
+      "name": "Tommy DeVito",
+      "key": "tommy devito",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 0,
+      "qb2": 18
     },
     {
       "name": "Andy Dalton",
@@ -298,6 +298,15 @@
       "qb2": 14
     },
     {
+      "name": "Kedon Slovis",
+      "key": "kedon slovis",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 0,
+      "qb2": 12
+    },
+    {
       "name": "Tyler Shough",
       "key": "tyler shough",
       "pos": "QB",
@@ -313,34 +322,7 @@
       "half": null,
       "ppr": null,
       "qb1": 0,
-      "qb2": 9
-    },
-    {
-      "name": "Kedon Slovis",
-      "key": "kedon slovis",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 0,
-      "qb2": 9
-    },
-    {
-      "name": "Daniel Jones",
-      "key": "daniel jones",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 0,
       "qb2": 8
-    },
-    {
-      "name": "Marcus Mariota",
-      "key": "marcus mariota",
-      "pos": "QB",
-      "half": null,
-      "ppr": null,
-      "qb1": 0,
-      "qb2": 5
     },
     {
       "name": "Jameis Winston",
@@ -349,7 +331,43 @@
       "half": null,
       "ppr": null,
       "qb1": 0,
+      "qb2": 5
+    },
+    {
+      "name": "Quinn Ewers",
+      "key": "quinn ewers",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 0,
+      "qb2": 4
+    },
+    {
+      "name": "Ty Simpson",
+      "key": "ty simpson",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 0,
+      "qb2": 3
+    },
+    {
+      "name": "Justin Fields",
+      "key": "justin fields",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 0,
       "qb2": 2
+    },
+    {
+      "name": "Marcus Mariota",
+      "key": "marcus mariota",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 0,
+      "qb2": 1
     },
     {
       "name": "Mac Jones",
@@ -359,6 +377,33 @@
       "ppr": null,
       "qb1": 0,
       "qb2": 1
+    },
+    {
+      "name": "Daniel Jones",
+      "key": "daniel jones",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 0,
+      "qb2": 1
+    },
+    {
+      "name": "Tanner McKee",
+      "key": "tanner mckee",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 0,
+      "qb2": 1
+    },
+    {
+      "name": "Behren Morton",
+      "key": "behren morton",
+      "pos": "QB",
+      "half": null,
+      "ppr": null,
+      "qb1": 0,
+      "qb2": 0
     },
     {
       "name": "Jahmyr Gibbs",
@@ -379,20 +424,11 @@
       "qb2": null
     },
     {
-      "name": "Bijan Robinson",
-      "key": "bijan robinson",
-      "pos": "RB",
-      "half": 93,
-      "ppr": 96,
-      "qb1": null,
-      "qb2": null
-    },
-    {
       "name": "Kenneth Walker III",
       "key": "kenneth walker",
       "pos": "RB",
-      "half": 89,
-      "ppr": 91,
+      "half": 90,
+      "ppr": 92,
       "qb1": null,
       "qb2": null
     },
@@ -400,17 +436,8 @@
       "name": "James Cook III",
       "key": "james cook",
       "pos": "RB",
-      "half": 86,
-      "ppr": 88,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Bucky Irving",
-      "key": "bucky irving",
-      "pos": "RB",
-      "half": 85,
-      "ppr": 87,
+      "half": 88,
+      "ppr": 90,
       "qb1": null,
       "qb2": null
     },
@@ -418,26 +445,35 @@
       "name": "Chuba Hubbard",
       "key": "chuba hubbard",
       "pos": "RB",
-      "half": 80,
-      "ppr": 82,
+      "half": 87,
+      "ppr": 89,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Jonah Coleman",
-      "key": "jonah coleman",
+      "name": "Bijan Robinson",
+      "key": "bijan robinson",
       "pos": "RB",
-      "half": 72,
-      "ppr": 74,
+      "half": 83,
+      "ppr": 85,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Javonte Williams",
-      "key": "javonte williams",
+      "name": "Jonathan Taylor",
+      "key": "jonathan taylor",
       "pos": "RB",
-      "half": 62,
-      "ppr": 64,
+      "half": 73,
+      "ppr": 75,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Tony Pollard",
+      "key": "tony pollard",
+      "pos": "RB",
+      "half": 70,
+      "ppr": 72,
       "qb1": null,
       "qb2": null
     },
@@ -445,8 +481,26 @@
       "name": "Blake Corum",
       "key": "blake corum",
       "pos": "RB",
-      "half": 61,
-      "ppr": 63,
+      "half": 67,
+      "ppr": 69,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Bhayshul Tuten",
+      "key": "bhayshul tuten",
+      "pos": "RB",
+      "half": 65,
+      "ppr": 67,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Jonah Coleman",
+      "key": "jonah coleman",
+      "pos": "RB",
+      "half": 63,
+      "ppr": 65,
       "qb1": null,
       "qb2": null
     },
@@ -460,29 +514,11 @@
       "qb2": null
     },
     {
-      "name": "Tony Pollard",
-      "key": "tony pollard",
+      "name": "Zach Charbonnet",
+      "key": "zach charbonnet",
       "pos": "RB",
-      "half": 58,
-      "ppr": 60,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Ashton Jeanty",
-      "key": "ashton jeanty",
-      "pos": "RB",
-      "half": 58,
-      "ppr": 60,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Jonathan Taylor",
-      "key": "jonathan taylor",
-      "pos": "RB",
-      "half": 54,
-      "ppr": 56,
+      "half": 57,
+      "ppr": 59,
       "qb1": null,
       "qb2": null
     },
@@ -490,17 +526,44 @@
       "name": "Josh Jacobs",
       "key": "josh jacobs",
       "pos": "RB",
+      "half": 57,
+      "ppr": 59,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Javonte Williams",
+      "key": "javonte williams",
+      "pos": "RB",
+      "half": 55,
+      "ppr": 57,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Ashton Jeanty",
+      "key": "ashton jeanty",
+      "pos": "RB",
+      "half": 54,
+      "ppr": 56,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Jeremiyah Love",
+      "key": "jeremiyah love",
+      "pos": "RB",
       "half": 53,
       "ppr": 55,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Bhayshul Tuten",
-      "key": "bhayshul tuten",
+      "name": "Chase Brown",
+      "key": "chase brown",
       "pos": "RB",
-      "half": 53,
-      "ppr": 55,
+      "half": 47,
+      "ppr": 49,
       "qb1": null,
       "qb2": null
     },
@@ -508,8 +571,17 @@
       "name": "Derrick Henry",
       "key": "derrick henry",
       "pos": "RB",
-      "half": 51,
-      "ppr": 52,
+      "half": 43,
+      "ppr": 45,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Omarion Hampton",
+      "key": "omarion hampton",
+      "pos": "RB",
+      "half": 43,
+      "ppr": 45,
       "qb1": null,
       "qb2": null
     },
@@ -517,17 +589,8 @@
       "name": "Rhamondre Stevenson",
       "key": "rhamondre stevenson",
       "pos": "RB",
-      "half": 47,
-      "ppr": 49,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Saquon Barkley",
-      "key": "saquon barkley",
-      "pos": "RB",
-      "half": 47,
-      "ppr": 49,
+      "half": 42,
+      "ppr": 44,
       "qb1": null,
       "qb2": null
     },
@@ -535,17 +598,8 @@
       "name": "Jaylen Warren",
       "key": "jaylen warren",
       "pos": "RB",
-      "half": 45,
-      "ppr": 47,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Zach Charbonnet",
-      "key": "zach charbonnet",
-      "pos": "RB",
-      "half": 44,
-      "ppr": 46,
+      "half": 42,
+      "ppr": 44,
       "qb1": null,
       "qb2": null
     },
@@ -559,17 +613,8 @@
       "qb2": null
     },
     {
-      "name": "Omarion Hampton",
-      "key": "omarion hampton",
-      "pos": "RB",
-      "half": 38,
-      "ppr": 40,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Kyren Williams",
-      "key": "kyren williams",
+      "name": "Kyle Monangai",
+      "key": "kyle monangai",
       "pos": "RB",
       "half": 37,
       "ppr": 39,
@@ -577,8 +622,8 @@
       "qb2": null
     },
     {
-      "name": "Ollie Gordon II",
-      "key": "ollie gordon",
+      "name": "Saquon Barkley",
+      "key": "saquon barkley",
       "pos": "RB",
       "half": 36,
       "ppr": 38,
@@ -586,17 +631,17 @@
       "qb2": null
     },
     {
-      "name": "Breece Hall",
-      "key": "breece hall",
+      "name": "Jacory Croskey-Merritt",
+      "key": "jacory croskey merritt",
       "pos": "RB",
-      "half": 35,
-      "ppr": 37,
+      "half": 34,
+      "ppr": 36,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Chase Brown",
-      "key": "chase brown",
+      "name": "Braelon Allen",
+      "key": "braelon allen",
       "pos": "RB",
       "half": 33,
       "ppr": 35,
@@ -604,8 +649,26 @@
       "qb2": null
     },
     {
-      "name": "Travis Etienne Jr.",
-      "key": "travis etienne",
+      "name": "Breece Hall",
+      "key": "breece hall",
+      "pos": "RB",
+      "half": 32,
+      "ppr": 34,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Sean Tucker",
+      "key": "sean tucker",
+      "pos": "RB",
+      "half": 32,
+      "ppr": 34,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Bucky Irving",
+      "key": "bucky irving",
       "pos": "RB",
       "half": 30,
       "ppr": 32,
@@ -613,11 +676,11 @@
       "qb2": null
     },
     {
-      "name": "Jeremiyah Love",
-      "key": "jeremiyah love",
+      "name": "Ollie Gordon II",
+      "key": "ollie gordon",
       "pos": "RB",
-      "half": 30,
-      "ppr": 32,
+      "half": 29,
+      "ppr": 31,
       "qb1": null,
       "qb2": null
     },
@@ -625,41 +688,14 @@
       "name": "Quinshon Judkins",
       "key": "quinshon judkins",
       "pos": "RB",
-      "half": 29,
-      "ppr": 31,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Jacory Croskey-Merritt",
-      "key": "jacory croskey merritt",
-      "pos": "RB",
-      "half": 29,
-      "ppr": 31,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Woody Marks",
-      "key": "woody marks",
-      "pos": "RB",
       "half": 28,
       "ppr": 30,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Kyle Monangai",
-      "key": "kyle monangai",
-      "pos": "RB",
-      "half": 27,
-      "ppr": 29,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Braelon Allen",
-      "key": "braelon allen",
+      "name": "Travis Etienne Jr.",
+      "key": "travis etienne",
       "pos": "RB",
       "half": 27,
       "ppr": 29,
@@ -670,8 +706,8 @@
       "name": "Aaron Jones Sr.",
       "key": "aaron jones",
       "pos": "RB",
-      "half": 24,
-      "ppr": 26,
+      "half": 26,
+      "ppr": 28,
       "qb1": null,
       "qb2": null
     },
@@ -679,8 +715,53 @@
       "name": "Jordan Mason",
       "key": "jordan mason",
       "pos": "RB",
+      "half": 26,
+      "ppr": 27,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "RJ Harvey",
+      "key": "rj harvey",
+      "pos": "RB",
+      "half": 25,
+      "ppr": 27,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Kyren Williams",
+      "key": "kyren williams",
+      "pos": "RB",
+      "half": 24,
+      "ppr": 26,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Woody Marks",
+      "key": "woody marks",
+      "pos": "RB",
+      "half": 24,
+      "ppr": 26,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Justice Hill",
+      "key": "justice hill",
+      "pos": "RB",
       "half": 23,
       "ppr": 25,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Dylan Sampson",
+      "key": "dylan sampson",
+      "pos": "RB",
+      "half": 22,
+      "ppr": 24,
       "qb1": null,
       "qb2": null
     },
@@ -694,47 +775,11 @@
       "qb2": null
     },
     {
-      "name": "Tyler Allgeier",
-      "key": "tyler allgeier",
-      "pos": "RB",
-      "half": 22,
-      "ppr": 24,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "RJ Harvey",
-      "key": "rj harvey",
-      "pos": "RB",
-      "half": 21,
-      "ppr": 23,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Justice Hill",
-      "key": "justice hill",
-      "pos": "RB",
-      "half": 21,
-      "ppr": 23,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Sione Vaki",
-      "key": "sione vaki",
-      "pos": "RB",
-      "half": 20,
-      "ppr": 22,
-      "qb1": null,
-      "qb2": null
-    },
-    {
       "name": "Samaje Perine",
       "key": "samaje perine",
       "pos": "RB",
-      "half": 20,
-      "ppr": 22,
+      "half": 21,
+      "ppr": 23,
       "qb1": null,
       "qb2": null
     },
@@ -742,14 +787,23 @@
       "name": "Kaelon Black",
       "key": "kaelon black",
       "pos": "RB",
-      "half": 20,
-      "ppr": 22,
+      "half": 21,
+      "ppr": 23,
       "qb1": null,
       "qb2": null
     },
     {
       "name": "Rico Dowdle",
       "key": "rico dowdle",
+      "pos": "RB",
+      "half": 20,
+      "ppr": 22,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Emanuel Wilson",
+      "key": "emanuel wilson",
       "pos": "RB",
       "half": 19,
       "ppr": 21,
@@ -760,14 +814,14 @@
       "name": "J.K. Dobbins",
       "key": "jk dobbins",
       "pos": "RB",
-      "half": 19,
-      "ppr": 21,
+      "half": 18,
+      "ppr": 20,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Emanuel Wilson",
-      "key": "emanuel wilson",
+      "name": "Kaytron Allen",
+      "key": "kaytron allen",
       "pos": "RB",
       "half": 18,
       "ppr": 20,
@@ -775,17 +829,8 @@
       "qb2": null
     },
     {
-      "name": "Dylan Sampson",
-      "key": "dylan sampson",
-      "pos": "RB",
-      "half": 18,
-      "ppr": 20,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Mike Washington Jr.",
-      "key": "mike washington",
+      "name": "Jaylen Wright",
+      "key": "jaylen wright",
       "pos": "RB",
       "half": 17,
       "ppr": 19,
@@ -793,11 +838,38 @@
       "qb2": null
     },
     {
-      "name": "Audric Estime",
-      "key": "audric estime",
+      "name": "Jonathon Brooks",
+      "key": "jonathon brooks",
       "pos": "RB",
       "half": 16,
       "ppr": 18,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Tyler Allgeier",
+      "key": "tyler allgeier",
+      "pos": "RB",
+      "half": 16,
+      "ppr": 18,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Mike Washington Jr.",
+      "key": "mike washington",
+      "pos": "RB",
+      "half": 16,
+      "ppr": 18,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Sione Vaki",
+      "key": "sione vaki",
+      "pos": "RB",
+      "half": 14,
+      "ppr": 16,
       "qb1": null,
       "qb2": null
     },
@@ -805,26 +877,35 @@
       "name": "Tyrone Tracy Jr.",
       "key": "tyrone tracy",
       "pos": "RB",
-      "half": 16,
-      "ppr": 18,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Jonathon Brooks",
-      "key": "jonathon brooks",
-      "pos": "RB",
-      "half": 15,
-      "ppr": 17,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Keaton Mitchell",
-      "key": "keaton mitchell",
-      "pos": "RB",
       "half": 14,
       "ppr": 16,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Austin Ekeler",
+      "key": "austin ekeler",
+      "pos": "RB",
+      "half": 13,
+      "ppr": 15,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Tank Bigsby",
+      "key": "tank bigsby",
+      "pos": "RB",
+      "half": 13,
+      "ppr": 15,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Raheim Sanders",
+      "key": "raheim sanders",
+      "pos": "RB",
+      "half": 13,
+      "ppr": 15,
       "qb1": null,
       "qb2": null
     },
@@ -838,8 +919,8 @@
       "qb2": null
     },
     {
-      "name": "Jaylen Wright",
-      "key": "jaylen wright",
+      "name": "Isiah Pacheco",
+      "key": "isiah pacheco",
       "pos": "RB",
       "half": 12,
       "ppr": 14,
@@ -847,56 +928,11 @@
       "qb2": null
     },
     {
-      "name": "Will Shipley",
-      "key": "will shipley",
+      "name": "TreVeyon Henderson",
+      "key": "treveyon henderson",
       "pos": "RB",
-      "half": 11,
-      "ppr": 13,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Corey Kiner",
-      "key": "corey kiner",
-      "pos": "RB",
-      "half": 11,
-      "ppr": 13,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Alvin Kamara",
-      "key": "alvin kamara",
-      "pos": "RB",
-      "half": 11,
-      "ppr": 13,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Devin Singletary",
-      "key": "devin singletary",
-      "pos": "RB",
-      "half": 10,
-      "ppr": 12,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Austin Ekeler",
-      "key": "austin ekeler",
-      "pos": "RB",
-      "half": 9,
-      "ppr": 11,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Seth McGowan",
-      "key": "seth mcgowan",
-      "pos": "RB",
-      "half": 9,
-      "ppr": 11,
+      "half": 12,
+      "ppr": 14,
       "qb1": null,
       "qb2": null
     },
@@ -904,53 +940,17 @@
       "name": "Jawhar Jordan",
       "key": "jawhar jordan",
       "pos": "RB",
-      "half": 9,
-      "ppr": 11,
+      "half": 12,
+      "ppr": 14,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Chris Rodriguez Jr.",
-      "key": "chris rodriguez",
+      "name": "Josh Williams",
+      "key": "josh williams",
       "pos": "RB",
-      "half": 9,
-      "ppr": 10,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Brian Robinson Jr.",
-      "key": "brian robinson",
-      "pos": "RB",
-      "half": 9,
-      "ppr": 10,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Tank Bigsby",
-      "key": "tank bigsby",
-      "pos": "RB",
-      "half": 8,
-      "ppr": 9,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Ameer Abdullah",
-      "key": "ameer abdullah",
-      "pos": "RB",
-      "half": 8,
-      "ppr": 9,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Kaleb Johnson",
-      "key": "kaleb johnson",
-      "pos": "RB",
-      "half": 8,
-      "ppr": 9,
+      "half": 12,
+      "ppr": 14,
       "qb1": null,
       "qb2": null
     },
@@ -958,17 +958,89 @@
       "name": "Rachaad White",
       "key": "rachaad white",
       "pos": "RB",
+      "half": 11,
+      "ppr": 13,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Brian Robinson Jr.",
+      "key": "brian robinson",
+      "pos": "RB",
+      "half": 10,
+      "ppr": 12,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Corey Kiner",
+      "key": "corey kiner",
+      "pos": "RB",
+      "half": 9,
+      "ppr": 10,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Audric Estime",
+      "key": "audric estime",
+      "pos": "RB",
+      "half": 9,
+      "ppr": 10,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Alvin Kamara",
+      "key": "alvin kamara",
+      "pos": "RB",
+      "half": 8,
+      "ppr": 9,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Keaton Mitchell",
+      "key": "keaton mitchell",
+      "pos": "RB",
       "half": 7,
       "ppr": 8,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Isiah Pacheco",
-      "key": "isiah pacheco",
+      "name": "Devin Singletary",
+      "key": "devin singletary",
       "pos": "RB",
       "half": 7,
       "ppr": 8,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Kaleb Johnson",
+      "key": "kaleb johnson",
+      "pos": "RB",
+      "half": 7,
+      "ppr": 8,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Seth McGowan",
+      "key": "seth mcgowan",
+      "pos": "RB",
+      "half": 7,
+      "ppr": 8,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Kenny Gainwell",
+      "key": "kenny gainwell",
+      "pos": "RB",
+      "half": 6,
+      "ppr": 7,
       "qb1": null,
       "qb2": null
     },
@@ -982,17 +1054,8 @@
       "qb2": null
     },
     {
-      "name": "TreVeyon Henderson",
-      "key": "treveyon henderson",
-      "pos": "RB",
-      "half": 5,
-      "ppr": 6,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Kaytron Allen",
-      "key": "kaytron allen",
+      "name": "Kimani Vidal",
+      "key": "kimani vidal",
       "pos": "RB",
       "half": 5,
       "ppr": 6,
@@ -1009,26 +1072,8 @@
       "qb2": null
     },
     {
-      "name": "Kendre Miller",
-      "key": "kendre miller",
-      "pos": "RB",
-      "half": 4,
-      "ppr": 5,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Kenny Gainwell",
-      "key": "kenny gainwell",
-      "pos": "RB",
-      "half": 4,
-      "ppr": 5,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Nicholas Singleton",
-      "key": "nicholas singleton",
+      "name": "Will Shipley",
+      "key": "will shipley",
       "pos": "RB",
       "half": 3,
       "ppr": 4,
@@ -1036,8 +1081,8 @@
       "qb2": null
     },
     {
-      "name": "Kimani Vidal",
-      "key": "kimani vidal",
+      "name": "Ameer Abdullah",
+      "key": "ameer abdullah",
       "pos": "RB",
       "half": 2,
       "ppr": 3,
@@ -1045,11 +1090,47 @@
       "qb2": null
     },
     {
+      "name": "Kendre Miller",
+      "key": "kendre miller",
+      "pos": "RB",
+      "half": 1,
+      "ppr": 2,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Nicholas Singleton",
+      "key": "nicholas singleton",
+      "pos": "RB",
+      "half": 1,
+      "ppr": 2,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Salvon Ahmed",
+      "key": "salvon ahmed",
+      "pos": "RB",
+      "half": 1,
+      "ppr": 2,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Tyler Goodson",
+      "key": "tyler goodson",
+      "pos": "RB",
+      "half": 1,
+      "ppr": 1,
+      "qb1": null,
+      "qb2": null
+    },
+    {
       "name": "Jaxon Smith-Njigba",
       "key": "jaxon smith njigba",
       "pos": "WR",
-      "half": 106,
-      "ppr": 109,
+      "half": 109,
+      "ppr": 112,
       "qb1": null,
       "qb2": null
     },
@@ -1063,17 +1144,17 @@
       "qb2": null
     },
     {
-      "name": "CeeDee Lamb",
-      "key": "ceedee lamb",
+      "name": "Amon-Ra St. Brown",
+      "key": "amon ra st brown",
       "pos": "WR",
-      "half": 87,
-      "ppr": 90,
+      "half": 85,
+      "ppr": 88,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Amon-Ra St. Brown",
-      "key": "amon ra st brown",
+      "name": "CeeDee Lamb",
+      "key": "ceedee lamb",
       "pos": "WR",
       "half": 82,
       "ppr": 85,
@@ -1081,8 +1162,8 @@
       "qb2": null
     },
     {
-      "name": "Christian Watson",
-      "key": "christian watson",
+      "name": "Justin Jefferson",
+      "key": "justin jefferson",
       "pos": "WR",
       "half": 76,
       "ppr": 79,
@@ -1090,8 +1171,8 @@
       "qb2": null
     },
     {
-      "name": "Justin Jefferson",
-      "key": "justin jefferson",
+      "name": "Christian Watson",
+      "key": "christian watson",
       "pos": "WR",
       "half": 73,
       "ppr": 76,
@@ -1102,8 +1183,8 @@
       "name": "Matthew Golden",
       "key": "matthew golden",
       "pos": "WR",
-      "half": 64,
-      "ppr": 67,
+      "half": 72,
+      "ppr": 75,
       "qb1": null,
       "qb2": null
     },
@@ -1111,8 +1192,8 @@
       "name": "Drake London",
       "key": "drake london",
       "pos": "WR",
-      "half": 60,
-      "ppr": 63,
+      "half": 64,
+      "ppr": 67,
       "qb1": null,
       "qb2": null
     },
@@ -1135,24 +1216,6 @@
       "qb2": null
     },
     {
-      "name": "Malik Nabers",
-      "key": "malik nabers",
-      "pos": "WR",
-      "half": 57,
-      "ppr": 60,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "DeVonta Smith",
-      "key": "devonta smith",
-      "pos": "WR",
-      "half": 57,
-      "ppr": 60,
-      "qb1": null,
-      "qb2": null
-    },
-    {
       "name": "Carnell Tate",
       "key": "carnell tate",
       "pos": "WR",
@@ -1171,56 +1234,11 @@
       "qb2": null
     },
     {
-      "name": "Tetairoa McMillan",
-      "key": "tetairoa mcmillan",
-      "pos": "WR",
-      "half": 54,
-      "ppr": 57,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "George Pickens",
-      "key": "george pickens",
-      "pos": "WR",
-      "half": 51,
-      "ppr": 54,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Mike Evans",
-      "key": "mike evans",
-      "pos": "WR",
-      "half": 49,
-      "ppr": 52,
-      "qb1": null,
-      "qb2": null
-    },
-    {
       "name": "Chris Olave",
       "key": "chris olave",
       "pos": "WR",
-      "half": 49,
-      "ppr": 52,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Rome Odunze",
-      "key": "rome odunze",
-      "pos": "WR",
-      "half": 49,
-      "ppr": 52,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "DJ Moore",
-      "key": "dj moore",
-      "pos": "WR",
-      "half": 46,
-      "ppr": 48,
+      "half": 55,
+      "ppr": 58,
       "qb1": null,
       "qb2": null
     },
@@ -1228,14 +1246,95 @@
       "name": "Parker Washington",
       "key": "parker washington",
       "pos": "WR",
-      "half": 42,
-      "ppr": 45,
+      "half": 54,
+      "ppr": 57,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Tetairoa McMillan",
+      "key": "tetairoa mcmillan",
+      "pos": "WR",
+      "half": 52,
+      "ppr": 55,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Malik Nabers",
+      "key": "malik nabers",
+      "pos": "WR",
+      "half": 51,
+      "ppr": 54,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "George Pickens",
+      "key": "george pickens",
+      "pos": "WR",
+      "half": 48,
+      "ppr": 51,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "DeVonta Smith",
+      "key": "devonta smith",
+      "pos": "WR",
+      "half": 48,
+      "ppr": 51,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Rome Odunze",
+      "key": "rome odunze",
+      "pos": "WR",
+      "half": 47,
+      "ppr": 50,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Jameson Williams",
+      "key": "jameson williams",
+      "pos": "WR",
+      "half": 46,
+      "ppr": 49,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "DJ Moore",
+      "key": "dj moore",
+      "pos": "WR",
+      "half": 45,
+      "ppr": 48,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Ladd McConkey",
+      "key": "ladd mcconkey",
+      "pos": "WR",
+      "half": 43,
+      "ppr": 46,
       "qb1": null,
       "qb2": null
     },
     {
       "name": "Luther Burden III",
       "key": "luther burden",
+      "pos": "WR",
+      "half": 43,
+      "ppr": 46,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Mike Evans",
+      "key": "mike evans",
       "pos": "WR",
       "half": 42,
       "ppr": 45,
@@ -1246,8 +1345,8 @@
       "name": "Garrett Wilson",
       "key": "garrett wilson",
       "pos": "WR",
-      "half": 40,
-      "ppr": 43,
+      "half": 39,
+      "ppr": 42,
       "qb1": null,
       "qb2": null
     },
@@ -1255,26 +1354,8 @@
       "name": "Josh Downs",
       "key": "josh downs",
       "pos": "WR",
-      "half": 39,
-      "ppr": 42,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Jameson Williams",
-      "key": "jameson williams",
-      "pos": "WR",
-      "half": 38,
-      "ppr": 41,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Jakobi Meyers",
-      "key": "jakobi meyers",
-      "pos": "WR",
-      "half": 36,
-      "ppr": 39,
+      "half": 37,
+      "ppr": 40,
       "qb1": null,
       "qb2": null
     },
@@ -1288,8 +1369,17 @@
       "qb2": null
     },
     {
-      "name": "Davante Adams",
-      "key": "davante adams",
+      "name": "KC Concepcion Jr.",
+      "key": "kc concepcion",
+      "pos": "WR",
+      "half": 33,
+      "ppr": 36,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Deebo Samuel Sr.",
+      "key": "deebo samuel",
       "pos": "WR",
       "half": 32,
       "ppr": 35,
@@ -1297,8 +1387,17 @@
       "qb2": null
     },
     {
-      "name": "KC Concepcion Jr.",
-      "key": "kc concepcion",
+      "name": "Pat Bryant",
+      "key": "pat bryant",
+      "pos": "WR",
+      "half": 32,
+      "ppr": 35,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Jalen Coker",
+      "key": "jalen coker",
       "pos": "WR",
       "half": 31,
       "ppr": 34,
@@ -1306,17 +1405,8 @@
       "qb2": null
     },
     {
-      "name": "Ladd McConkey",
-      "key": "ladd mcconkey",
-      "pos": "WR",
-      "half": 30,
-      "ppr": 33,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Rashee Rice",
-      "key": "rashee rice",
+      "name": "Khalil Shakir",
+      "key": "khalil shakir",
       "pos": "WR",
       "half": 29,
       "ppr": 32,
@@ -1324,8 +1414,8 @@
       "qb2": null
     },
     {
-      "name": "Jalen Coker",
-      "key": "jalen coker",
+      "name": "Rashee Rice",
+      "key": "rashee rice",
       "pos": "WR",
       "half": 29,
       "ppr": 32,
@@ -1342,11 +1432,11 @@
       "qb2": null
     },
     {
-      "name": "Pat Bryant",
-      "key": "pat bryant",
+      "name": "Jakobi Meyers",
+      "key": "jakobi meyers",
       "pos": "WR",
-      "half": 28,
-      "ppr": 31,
+      "half": 27,
+      "ppr": 30,
       "qb1": null,
       "qb2": null
     },
@@ -1360,11 +1450,20 @@
       "qb2": null
     },
     {
-      "name": "Denzel Boston",
-      "key": "denzel boston",
+      "name": "Ted Hurst III",
+      "key": "ted hurst",
       "pos": "WR",
       "half": 27,
       "ppr": 30,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Jaylen Waddle",
+      "key": "jaylen waddle",
+      "pos": "WR",
+      "half": 26,
+      "ppr": 29,
       "qb1": null,
       "qb2": null
     },
@@ -1372,32 +1471,14 @@
       "name": "Caleb Douglas",
       "key": "caleb douglas",
       "pos": "WR",
-      "half": 27,
-      "ppr": 30,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Keenan Allen",
-      "key": "keenan allen",
-      "pos": "WR",
-      "half": 27,
-      "ppr": 30,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Deebo Samuel Sr.",
-      "key": "deebo samuel",
-      "pos": "WR",
       "half": 25,
       "ppr": 28,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Jaylen Waddle",
-      "key": "jaylen waddle",
+      "name": "Harrison Wallace III",
+      "key": "harrison wallace",
       "pos": "WR",
       "half": 24,
       "ppr": 27,
@@ -1414,8 +1495,8 @@
       "qb2": null
     },
     {
-      "name": "Khalil Shakir",
-      "key": "khalil shakir",
+      "name": "Omar Cooper Jr.",
+      "key": "omar cooper",
       "pos": "WR",
       "half": 22,
       "ppr": 25,
@@ -1432,29 +1513,11 @@
       "qb2": null
     },
     {
-      "name": "Jordyn Tyson",
-      "key": "jordyn tyson",
+      "name": "Keenan Allen",
+      "key": "keenan allen",
       "pos": "WR",
       "half": 22,
       "ppr": 24,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Makai Lemon",
-      "key": "makai lemon",
-      "pos": "WR",
-      "half": 22,
-      "ppr": 24,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Josh Cameron",
-      "key": "josh cameron",
-      "pos": "WR",
-      "half": 21,
-      "ppr": 23,
       "qb1": null,
       "qb2": null
     },
@@ -1462,17 +1525,17 @@
       "name": "Konata Mumpfield",
       "key": "konata mumpfield",
       "pos": "WR",
-      "half": 21,
-      "ppr": 23,
+      "half": 22,
+      "ppr": 24,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Malachi Fields",
-      "key": "malachi fields",
+      "name": "Davante Adams",
+      "key": "davante adams",
       "pos": "WR",
-      "half": 20,
-      "ppr": 22,
+      "half": 22,
+      "ppr": 24,
       "qb1": null,
       "qb2": null
     },
@@ -1480,14 +1543,41 @@
       "name": "Tre Tucker",
       "key": "tre tucker",
       "pos": "WR",
+      "half": 21,
+      "ppr": 23,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Jordyn Tyson",
+      "key": "jordyn tyson",
+      "pos": "WR",
+      "half": 21,
+      "ppr": 23,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Denzel Boston",
+      "key": "denzel boston",
+      "pos": "WR",
+      "half": 20,
+      "ppr": 22,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Xavier Hutchinson",
+      "key": "xavier hutchinson",
+      "pos": "WR",
       "half": 19,
       "ppr": 21,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Omar Cooper Jr.",
-      "key": "omar cooper",
+      "name": "Makai Lemon",
+      "key": "makai lemon",
       "pos": "WR",
       "half": 18,
       "ppr": 20,
@@ -1495,11 +1585,11 @@
       "qb2": null
     },
     {
-      "name": "Harrison Wallace III",
-      "key": "harrison wallace",
+      "name": "Malachi Fields",
+      "key": "malachi fields",
       "pos": "WR",
-      "half": 18,
-      "ppr": 20,
+      "half": 17,
+      "ppr": 19,
       "qb1": null,
       "qb2": null
     },
@@ -1522,8 +1612,8 @@
       "qb2": null
     },
     {
-      "name": "Elic Ayomanor",
-      "key": "elic ayomanor",
+      "name": "Romeo Doubs",
+      "key": "romeo doubs",
       "pos": "WR",
       "half": 16,
       "ppr": 18,
@@ -1531,11 +1621,11 @@
       "qb2": null
     },
     {
-      "name": "Germie Bernard",
-      "key": "germie bernard",
+      "name": "Elic Ayomanor",
+      "key": "elic ayomanor",
       "pos": "WR",
-      "half": 15,
-      "ppr": 17,
+      "half": 16,
+      "ppr": 18,
       "qb1": null,
       "qb2": null
     },
@@ -1549,35 +1639,17 @@
       "qb2": null
     },
     {
-      "name": "Ted Hurst III",
-      "key": "ted hurst",
+      "name": "Germie Bernard",
+      "key": "germie bernard",
       "pos": "WR",
-      "half": 14,
-      "ppr": 16,
+      "half": 15,
+      "ppr": 17,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Tre' Harris",
-      "key": "tre harris",
-      "pos": "WR",
-      "half": 14,
-      "ppr": 16,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Xavier Hutchinson",
-      "key": "xavier hutchinson",
-      "pos": "WR",
-      "half": 14,
-      "ppr": 16,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Romeo Doubs",
-      "key": "romeo doubs",
+      "name": "DeMario Douglas",
+      "key": "demario douglas",
       "pos": "WR",
       "half": 14,
       "ppr": 16,
@@ -1588,14 +1660,14 @@
       "name": "Devaughn Vele",
       "key": "devaughn vele",
       "pos": "WR",
-      "half": 13,
-      "ppr": 15,
+      "half": 14,
+      "ppr": 16,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Brandon Aiyuk",
-      "key": "brandon aiyuk",
+      "name": "Quentin Johnston",
+      "key": "quentin johnston",
       "pos": "WR",
       "half": 13,
       "ppr": 15,
@@ -1603,65 +1675,11 @@
       "qb2": null
     },
     {
-      "name": "DeMario Douglas",
-      "key": "demario douglas",
+      "name": "Ja'Kobi Lane",
+      "key": "jakobi lane",
       "pos": "WR",
-      "half": 12,
-      "ppr": 14,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Mack Hollins",
-      "key": "mack hollins",
-      "pos": "WR",
-      "half": 11,
-      "ppr": 13,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Xavier Worthy",
-      "key": "xavier worthy",
-      "pos": "WR",
-      "half": 10,
-      "ppr": 12,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Treylon Burks",
-      "key": "treylon burks",
-      "pos": "WR",
-      "half": 9,
-      "ppr": 11,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Antonio Williams",
-      "key": "antonio williams",
-      "pos": "WR",
-      "half": 8,
-      "ppr": 10,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Xavier Restrepo",
-      "key": "xavier restrepo",
-      "pos": "WR",
-      "half": 8,
-      "ppr": 10,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Rashod Bateman",
-      "key": "rashod bateman",
-      "pos": "WR",
-      "half": 8,
-      "ppr": 9,
+      "half": 13,
+      "ppr": 15,
       "qb1": null,
       "qb2": null
     },
@@ -1669,53 +1687,53 @@
       "name": "Chris Bell",
       "key": "chris bell",
       "pos": "WR",
+      "half": 12,
+      "ppr": 14,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Tre' Harris",
+      "key": "tre harris",
+      "pos": "WR",
+      "half": 12,
+      "ppr": 14,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Brandon Aiyuk",
+      "key": "brandon aiyuk",
+      "pos": "WR",
+      "half": 11,
+      "ppr": 13,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Treylon Burks",
+      "key": "treylon burks",
+      "pos": "WR",
+      "half": 10,
+      "ppr": 12,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Antonio Williams",
+      "key": "antonio williams",
+      "pos": "WR",
+      "half": 9,
+      "ppr": 11,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Josh Cameron",
+      "key": "josh cameron",
+      "pos": "WR",
       "half": 8,
-      "ppr": 9,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Darius Cooper",
-      "key": "darius cooper",
-      "pos": "WR",
-      "half": 7,
-      "ppr": 8,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Cooper Kupp",
-      "key": "cooper kupp",
-      "pos": "WR",
-      "half": 7,
-      "ppr": 8,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "A.J. Brown",
-      "key": "aj brown",
-      "pos": "WR",
-      "half": 7,
-      "ppr": 8,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Rashid Shaheed",
-      "key": "rashid shaheed",
-      "pos": "WR",
-      "half": 6,
-      "ppr": 7,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Jordan Watkins",
-      "key": "jordan watkins",
-      "pos": "WR",
-      "half": 6,
-      "ppr": 7,
+      "ppr": 10,
       "qb1": null,
       "qb2": null
     },
@@ -1723,14 +1741,50 @@
       "name": "Jerry Jeudy",
       "key": "jerry jeudy",
       "pos": "WR",
-      "half": 6,
-      "ppr": 7,
+      "half": 8,
+      "ppr": 10,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Andrei Iosivas",
-      "key": "andrei iosivas",
+      "name": "Mack Hollins",
+      "key": "mack hollins",
+      "pos": "WR",
+      "half": 8,
+      "ppr": 9,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Cyrus Allen",
+      "key": "cyrus allen",
+      "pos": "WR",
+      "half": 8,
+      "ppr": 9,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Xavier Worthy",
+      "key": "xavier worthy",
+      "pos": "WR",
+      "half": 7,
+      "ppr": 8,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Xavier Restrepo",
+      "key": "xavier restrepo",
+      "pos": "WR",
+      "half": 7,
+      "ppr": 8,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Rashod Bateman",
+      "key": "rashod bateman",
       "pos": "WR",
       "half": 6,
       "ppr": 7,
@@ -1738,8 +1792,8 @@
       "qb2": null
     },
     {
-      "name": "Jalen McMillan",
-      "key": "jalen mcmillan",
+      "name": "Chris Godwin Jr.",
+      "key": "chris godwin",
       "pos": "WR",
       "half": 6,
       "ppr": 7,
@@ -1747,8 +1801,8 @@
       "qb2": null
     },
     {
-      "name": "Jack Bech",
-      "key": "jack bech",
+      "name": "Kalif Raymond",
+      "key": "kalif raymond",
       "pos": "WR",
       "half": 6,
       "ppr": 7,
@@ -1756,8 +1810,8 @@
       "qb2": null
     },
     {
-      "name": "Tai Felton",
-      "key": "tai felton",
+      "name": "Darnell Mooney",
+      "key": "darnell mooney",
       "pos": "WR",
       "half": 6,
       "ppr": 7,
@@ -1765,20 +1819,20 @@
       "qb2": null
     },
     {
-      "name": "Isaac TeSlaa",
-      "key": "isaac teslaa",
+      "name": "Brian Thomas Jr.",
+      "key": "brian thomas",
       "pos": "WR",
-      "half": 5,
-      "ppr": 6,
+      "half": 6,
+      "ppr": 7,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Travis Hunter",
-      "key": "travis hunter",
+      "name": "Anthony Gould",
+      "key": "anthony gould",
       "pos": "WR",
-      "half": 4,
-      "ppr": 5,
+      "half": 6,
+      "ppr": 7,
       "qb1": null,
       "qb2": null
     },
@@ -1786,14 +1840,32 @@
       "name": "Reggie Virgil",
       "key": "reggie virgil",
       "pos": "WR",
-      "half": 4,
-      "ppr": 5,
+      "half": 6,
+      "ppr": 7,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Zavion Thomas",
-      "key": "zavion thomas",
+      "name": "Laquon Treadwell",
+      "key": "laquon treadwell",
+      "pos": "WR",
+      "half": 6,
+      "ppr": 7,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "De'Zhaun Stribling",
+      "key": "dezhaun stribling",
+      "pos": "WR",
+      "half": 5,
+      "ppr": 6,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Cooper Kupp",
+      "key": "cooper kupp",
       "pos": "WR",
       "half": 4,
       "ppr": 5,
@@ -1801,8 +1873,8 @@
       "qb2": null
     },
     {
-      "name": "Darnell Mooney",
-      "key": "darnell mooney",
+      "name": "Jack Bech",
+      "key": "jack bech",
       "pos": "WR",
       "half": 4,
       "ppr": 5,
@@ -1819,6 +1891,15 @@
       "qb2": null
     },
     {
+      "name": "Michael Pittman Jr.",
+      "key": "michael pittman",
+      "pos": "WR",
+      "half": 4,
+      "ppr": 5,
+      "qb1": null,
+      "qb2": null
+    },
+    {
       "name": "Roman Wilson",
       "key": "roman wilson",
       "pos": "WR",
@@ -1828,8 +1909,8 @@
       "qb2": null
     },
     {
-      "name": "Cyrus Allen",
-      "key": "cyrus allen",
+      "name": "Jalen McMillan",
+      "key": "jalen mcmillan",
       "pos": "WR",
       "half": 3,
       "ppr": 4,
@@ -1837,8 +1918,8 @@
       "qb2": null
     },
     {
-      "name": "Michael Pittman Jr.",
-      "key": "michael pittman",
+      "name": "Rashid Shaheed",
+      "key": "rashid shaheed",
       "pos": "WR",
       "half": 3,
       "ppr": 4,
@@ -1846,38 +1927,11 @@
       "qb2": null
     },
     {
-      "name": "De'Zhaun Stribling",
-      "key": "dezhaun stribling",
+      "name": "Isaac TeSlaa",
+      "key": "isaac teslaa",
       "pos": "WR",
       "half": 3,
       "ppr": 4,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Ja'Kobi Lane",
-      "key": "jakobi lane",
-      "pos": "WR",
-      "half": 2,
-      "ppr": 3,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Jahan Dotson",
-      "key": "jahan dotson",
-      "pos": "WR",
-      "half": 1,
-      "ppr": 2,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Anthony Gould",
-      "key": "anthony gould",
-      "pos": "WR",
-      "half": 1,
-      "ppr": 2,
       "qb1": null,
       "qb2": null
     },
@@ -1909,8 +1963,8 @@
       "qb2": null
     },
     {
-      "name": "T.J. Hockenson",
-      "key": "tj hockenson",
+      "name": "Isaiah Likely",
+      "key": "isaiah likely",
       "pos": "TE",
       "half": 36,
       "ppr": 39,
@@ -1927,11 +1981,11 @@
       "qb2": null
     },
     {
-      "name": "Isaiah Likely",
-      "key": "isaiah likely",
+      "name": "T.J. Hockenson",
+      "key": "tj hockenson",
       "pos": "TE",
-      "half": 32,
-      "ppr": 35,
+      "half": 34,
+      "ppr": 37,
       "qb1": null,
       "qb2": null
     },
@@ -1954,17 +2008,17 @@
       "qb2": null
     },
     {
-      "name": "Tyler Warren",
-      "key": "tyler warren",
+      "name": "Dalton Kincaid",
+      "key": "dalton kincaid",
       "pos": "TE",
-      "half": 21,
-      "ppr": 24,
+      "half": 19,
+      "ppr": 22,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Dalton Kincaid",
-      "key": "dalton kincaid",
+      "name": "Tyler Warren",
+      "key": "tyler warren",
       "pos": "TE",
       "half": 18,
       "ppr": 20,
@@ -1972,8 +2026,8 @@
       "qb2": null
     },
     {
-      "name": "Tucker Kraft",
-      "key": "tucker kraft",
+      "name": "Cade Otton",
+      "key": "cade otton",
       "pos": "TE",
       "half": 15,
       "ppr": 17,
@@ -1981,38 +2035,11 @@
       "qb2": null
     },
     {
-      "name": "Brenton Strange",
-      "key": "brenton strange",
-      "pos": "TE",
-      "half": 14,
-      "ppr": 16,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Chig Okonkwo",
-      "key": "chig okonkwo",
-      "pos": "TE",
-      "half": 12,
-      "ppr": 14,
-      "qb1": null,
-      "qb2": null
-    },
-    {
       "name": "Colston Loveland",
       "key": "colston loveland",
       "pos": "TE",
-      "half": 12,
-      "ppr": 14,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Kyle Pitts Sr.",
-      "key": "kyle pitts",
-      "pos": "TE",
-      "half": 11,
-      "ppr": 13,
+      "half": 13,
+      "ppr": 15,
       "qb1": null,
       "qb2": null
     },
@@ -2020,26 +2047,17 @@
       "name": "Hunter Henry",
       "key": "hunter henry",
       "pos": "TE",
-      "half": 10,
-      "ppr": 12,
+      "half": 12,
+      "ppr": 14,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Mike Gesicki",
-      "key": "mike gesicki",
+      "name": "Brenton Strange",
+      "key": "brenton strange",
       "pos": "TE",
-      "half": 10,
-      "ppr": 11,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Darren Waller",
-      "key": "darren waller",
-      "pos": "TE",
-      "half": 10,
-      "ppr": 11,
+      "half": 12,
+      "ppr": 14,
       "qb1": null,
       "qb2": null
     },
@@ -2047,26 +2065,8 @@
       "name": "Pat Freiermuth",
       "key": "pat freiermuth",
       "pos": "TE",
-      "half": 10,
-      "ppr": 11,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Eli Raridon",
-      "key": "eli raridon",
-      "pos": "TE",
-      "half": 9,
-      "ppr": 10,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Michael Mayer",
-      "key": "michael mayer",
-      "pos": "TE",
-      "half": 8,
-      "ppr": 9,
+      "half": 11,
+      "ppr": 13,
       "qb1": null,
       "qb2": null
     },
@@ -2074,44 +2074,26 @@
       "name": "AJ Barner",
       "key": "aj barner",
       "pos": "TE",
-      "half": 7,
-      "ppr": 8,
+      "half": 11,
+      "ppr": 12,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Greg Dulcich",
-      "key": "greg dulcich",
+      "name": "Kyle Pitts Sr.",
+      "key": "kyle pitts",
       "pos": "TE",
-      "half": 6,
-      "ppr": 7,
+      "half": 10,
+      "ppr": 11,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Dallas Goedert",
-      "key": "dallas goedert",
+      "name": "Chig Okonkwo",
+      "key": "chig okonkwo",
       "pos": "TE",
-      "half": 6,
-      "ppr": 7,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Mark Andrews",
-      "key": "mark andrews",
-      "pos": "TE",
-      "half": 5,
-      "ppr": 6,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Dalton Schultz",
-      "key": "dalton schultz",
-      "pos": "TE",
-      "half": 5,
-      "ppr": 6,
+      "half": 10,
+      "ppr": 11,
       "qb1": null,
       "qb2": null
     },
@@ -2119,53 +2101,62 @@
       "name": "Tyler Higbee",
       "key": "tyler higbee",
       "pos": "TE",
+      "half": 10,
+      "ppr": 11,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Michael Mayer",
+      "key": "michael mayer",
+      "pos": "TE",
+      "half": 9,
+      "ppr": 10,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Mike Gesicki",
+      "key": "mike gesicki",
+      "pos": "TE",
+      "half": 8,
+      "ppr": 9,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Dallas Goedert",
+      "key": "dallas goedert",
+      "pos": "TE",
+      "half": 7,
+      "ppr": 8,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Mark Andrews",
+      "key": "mark andrews",
+      "pos": "TE",
+      "half": 6,
+      "ppr": 7,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Darren Waller",
+      "key": "darren waller",
+      "pos": "TE",
+      "half": 6,
+      "ppr": 7,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Greg Dulcich",
+      "key": "greg dulcich",
+      "pos": "TE",
       "half": 5,
       "ppr": 6,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Sam Roush",
-      "key": "sam roush",
-      "pos": "TE",
-      "half": 4,
-      "ppr": 5,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Cade Otton",
-      "key": "cade otton",
-      "pos": "TE",
-      "half": 3,
-      "ppr": 4,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Kenyon Sadiq",
-      "key": "kenyon sadiq",
-      "pos": "TE",
-      "half": 2,
-      "ppr": 3,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Colby Parkinson",
-      "key": "colby parkinson",
-      "pos": "TE",
-      "half": 2,
-      "ppr": 3,
-      "qb1": null,
-      "qb2": null
-    },
-    {
-      "name": "Evan Engram",
-      "key": "evan engram",
-      "pos": "TE",
-      "half": 1,
-      "ppr": 2,
       "qb1": null,
       "qb2": null
     },
@@ -2173,26 +2164,62 @@
       "name": "Juwan Johnson",
       "key": "juwan johnson",
       "pos": "TE",
-      "half": 1,
-      "ppr": 2,
+      "half": 5,
+      "ppr": 6,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Jake Ferguson",
-      "key": "jake ferguson",
+      "name": "Tommy Tremble",
+      "key": "tommy tremble",
       "pos": "TE",
-      "half": 1,
-      "ppr": 2,
+      "half": 5,
+      "ppr": 6,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Eli Stowers",
-      "key": "eli stowers",
+      "name": "Colby Parkinson",
+      "key": "colby parkinson",
+      "pos": "TE",
+      "half": 4,
+      "ppr": 5,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Eli Raridon",
+      "key": "eli raridon",
+      "pos": "TE",
+      "half": 3,
+      "ppr": 4,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Gunnar Helm",
+      "key": "gunnar helm",
+      "pos": "TE",
+      "half": 3,
+      "ppr": 4,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Dalton Schultz",
+      "key": "dalton schultz",
+      "pos": "TE",
+      "half": 2,
+      "ppr": 3,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "David Njoku",
+      "key": "david njoku",
       "pos": "TE",
       "half": 1,
-      "ppr": 1,
+      "ppr": 2,
       "qb1": null,
       "qb2": null
     },
@@ -2201,13 +2228,49 @@
       "key": "mason taylor",
       "pos": "TE",
       "half": 1,
+      "ppr": 2,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Sam Roush",
+      "key": "sam roush",
+      "pos": "TE",
+      "half": 1,
+      "ppr": 2,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Kenyon Sadiq",
+      "key": "kenyon sadiq",
+      "pos": "TE",
+      "half": 1,
       "ppr": 1,
       "qb1": null,
       "qb2": null
     },
     {
-      "name": "Gunnar Helm",
-      "key": "gunnar helm",
+      "name": "Evan Engram",
+      "key": "evan engram",
+      "pos": "TE",
+      "half": 1,
+      "ppr": 1,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Jake Ferguson",
+      "key": "jake ferguson",
+      "pos": "TE",
+      "half": 1,
+      "ppr": 1,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Eli Stowers",
+      "key": "eli stowers",
       "pos": "TE",
       "half": 1,
       "ppr": 1,
@@ -2226,6 +2289,24 @@
     {
       "name": "Max Klare",
       "key": "max klare",
+      "pos": "TE",
+      "half": 1,
+      "ppr": 1,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Josh Cuevas",
+      "key": "josh cuevas",
+      "pos": "TE",
+      "half": 1,
+      "ppr": 1,
+      "qb1": null,
+      "qb2": null
+    },
+    {
+      "name": "Darnell Washington",
+      "key": "darnell washington",
       "pos": "TE",
       "half": 1,
       "ppr": 1,
