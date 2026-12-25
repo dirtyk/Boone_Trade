@@ -8,11 +8,15 @@
 //
 // Discovery: Yahoo's article slugs end in a numeric id that changes every
 // week, so we scan a few index pages (Boone's author page, fantasy news) for
-// links to his rest-of-season position articles (see LINK_RE for the slug
-// formats), keep the highest week, then also read the "Trade Value Charts" link list on
-// one of those articles to fill in any position the index pages missed.
+// links to his rest-of-season position articles (see parseSlug), keep the
+// highest week, then also read the "Trade Value Charts" link list on one of
+// those articles to fill in any position the index pages missed.
 //
-// Exits non-zero (failing the GitHub Action) if a position can't be found or
+// Exits 0 without touching values.json when there is simply nothing newer to
+// scrape: Boone's last set comes out for the first playoff week (Week 15).
+//
+// Exits non-zero (failing the GitHub Action) if the index pages can't be read,
+// if no chart is found while one is expected, if a position is missing, or if
 // any position parses fewer than MIN_PLAYERS rows - that almost always means
 // Yahoo changed its markup.
 
@@ -20,6 +24,7 @@ const fs = require('fs');
 const path = require('path');
 
 const MIN_PLAYERS = 20;
+const FINAL_CHART_WEEK = 15; // Boone's last rest-of-season set of the year
 const OUT_FILE = path.join(__dirname, '..', 'values.json');
 const BASE = 'https://sports.yahoo.com';
 const USER_AGENT =
@@ -39,24 +44,52 @@ const SLUG_TO_POS = {
 };
 const POSITIONS = ['QB', 'RB', 'WR', 'TE'];
 
-// Yahoo has used two slug formats:
-//   through Week 12 (2026): <year>-trade-value-charts--justin-boones-fantasy-football-<pos>-breakdown-for-week-<N>-<id>.html
-//   from Week 13 (2026):    fantasy-football-justin-boones-rest-of-season-<pos>-rankings-for-week-<N>-<id>.html
-// The newer one has no year, so the season is inferred from today's date.
-const POS_ALT = '(quarterback|running-back|wide-receiver|tight-end)';
-const LINK_RE = new RegExp(
-  '\\/fantasy\\/articles?\\/(?:' +
-    `(\\d{4})-trade-value-charts--justin-boones-fantasy-football-${POS_ALT}-breakdown-for-week-(\\d+)` +
-    '|' +
-    `fantasy-football-justin-boones-rest-of-season-${POS_ALT}-rankings-for-week-(\\d+)` +
-    ')-(\\d+)\\.html',
-  'g'
-);
+// Yahoo keeps rewording these slugs. Seen in 2026:
+//   <year>-trade-value-charts--justin-boones-fantasy-football-<pos>-breakdown-for-week-<N>-<id>.html
+//   fantasy-football-justin-boones-rest-of-season-<pos>-rankings-for-week-<N>-<id>.html
+//   fantasy-football-playoff-rankings-justin-boones-rest-of-season-<pos>-outlook-week-<N>-<id>.html
+// So match on the parts that stay put (Boone + chart type + position + week)
+// rather than the exact wording. Dynasty charts are a different product.
+const LINK_RE = /\/fantasy\/articles?\/([a-z0-9-]*justin-boone[a-z0-9-]*)-(\d+)\.html/g;
+
+// -> { pos, year, week } or null if the slug isn't a rest-of-season chart
+function parseSlug(slug) {
+  if (!/trade-value-charts|rest-of-season/.test(slug) || /dynasty/.test(slug)) return null;
+  const pos = slug.match(/quarterback|running-back|wide-receiver|tight-end/);
+  const week = slug.match(/week-(\d+)/);
+  if (!pos || !week) return null;
+  const year = slug.match(/^(\d{4})-/);
+  return {
+    pos: SLUG_TO_POS[pos[0]],
+    // Slugs without a year: infer the season from today's date.
+    year: year ? Number(year[1]) : currentSeason(),
+    week: Number(week[1]),
+  };
+}
 
 // NFL season year: Jan/Feb games belong to the previous year's season.
 function currentSeason() {
   const now = new Date();
   return now.getUTCMonth() < 2 ? now.getUTCFullYear() - 1 : now.getUTCFullYear();
+}
+
+function readSaved() {
+  try {
+    return JSON.parse(fs.readFileSync(OUT_FILE, 'utf8'));
+  } catch {
+    return null;
+  }
+}
+
+const weekRank = (x) => x.year * 100 + x.week;
+
+// Is a chart due that we don't already have? Not in Jan-Aug, not before the
+// season starts, and not once the final set of the season is saved.
+function chartsExpected(saved) {
+  const now = new Date();
+  const month = now.getUTCMonth();
+  if (month < 8 || (month === 8 && now.getUTCDate() < 10)) return false;
+  return !(saved && saved.season === currentSeason() && saved.week >= FINAL_CHART_WEEK);
 }
 
 async function fetchHtml(url) {
@@ -69,12 +102,8 @@ async function fetchHtml(url) {
 function findChartLinks(html) {
   const found = [];
   for (const m of html.matchAll(LINK_RE)) {
-    found.push({
-      pos: SLUG_TO_POS[m[2] || m[4]],
-      year: m[1] ? Number(m[1]) : currentSeason(),
-      week: Number(m[3] || m[5]),
-      url: BASE + m[0],
-    });
+    const info = parseSlug(m[1]);
+    if (info) found.push({ ...info, url: BASE + m[0] });
   }
   return found;
 }
@@ -88,25 +117,43 @@ function linkFromUrl(url) {
 // Keep only the newest (year, week) and one URL per position.
 function pickLatest(links) {
   if (!links.length) return { year: null, week: null, byPos: {} };
-  const rank = (l) => l.year * 100 + l.week;
-  const best = Math.max(...links.map(rank));
+  const best = Math.max(...links.map(weekRank));
   const byPos = {};
-  for (const l of links) if (rank(l) === best) byPos[l.pos] = l.url;
-  const sample = links.find((l) => rank(l) === best);
+  for (const l of links) if (weekRank(l) === best) byPos[l.pos] = l.url;
+  const sample = links.find((l) => weekRank(l) === best);
   return { year: sample.year, week: sample.week, byPos };
 }
 
-async function discover() {
+// Returns null when there is nothing newer than values.json and none is due.
+async function discover(saved) {
   const links = [];
+  let sawBoone = false;
   for (const url of INDEX_PAGES) {
     try {
-      links.push(...findChartLinks(await fetchHtml(url)));
+      const html = await fetchHtml(url);
+      const pageLinks = findChartLinks(html);
+      if (/\/fantasy\/articles?\/[a-z0-9-]*justin-boone/.test(html)) sawBoone = true;
+      console.log(`index: ${pageLinks.length} chart links, ${html.length} bytes  (${url})`);
+      links.push(...pageLinks);
     } catch (e) {
       console.warn(`warn: ${e.message}`);
     }
   }
+  // No Boone article of any kind = blocked, consent page, or redesigned page.
+  if (!sawBoone) {
+    throw new Error('Yahoo index pages had no Justin Boone articles at all - blocked or redesigned?');
+  }
+
   let latest = pickLatest(links);
-  if (!latest.week) throw new Error('Could not find any Trade Value Chart links on Yahoo index pages.');
+  const savedRank = saved ? weekRank({ year: saved.season, week: saved.week }) : 0;
+  if (!latest.week || weekRank(latest) < savedRank) {
+    if (chartsExpected(saved)) {
+      throw new Error(
+        'Yahoo index pages loaded, but had no current Trade Value Chart links. The article slugs may have changed again.'
+      );
+    }
+    return null;
+  }
 
   // Fill gaps from the article's own "Trade Value Charts" link list.
   const missing = POSITIONS.filter((p) => !latest.byPos[p]);
@@ -157,7 +204,7 @@ function publishedAt(html) {
 function normalizeKey(name) {
   return name
     .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
+    .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/[.'’`,]/g, '')
     .replace(/[^a-z0-9]+/g, ' ')
@@ -204,6 +251,7 @@ function parsePosition(pos, html) {
 
 async function main() {
   const args = process.argv.slice(2);
+  const saved = readSaved();
   let latest;
   if (args.length) {
     latest = pickLatest(args.map(linkFromUrl));
@@ -213,7 +261,12 @@ async function main() {
       latest = pickLatest([...args.map(linkFromUrl), ...findChartLinks(html)]);
     }
   } else {
-    latest = await discover();
+    latest = await discover(saved);
+    if (!latest) {
+      const have = saved ? `${saved.season} week ${saved.week}` : 'nothing';
+      console.log(`::notice::No newer Trade Value Chart published and none expected. Keeping ${have}.`);
+      return;
+    }
   }
 
   const missing = POSITIONS.filter((p) => !latest.byPos[p]);
@@ -240,6 +293,20 @@ async function main() {
   // re-running against the same week produces an identical file and the
   // Action only commits when Boone actually publishes something new.
   const updated = dates.sort().pop() || null;
+
+  // Yahoo renames articles after publishing (old URLs redirect). Don't commit
+  // when only the source URLs differ.
+  if (
+    saved &&
+    saved.season === latest.year &&
+    saved.week === latest.week &&
+    saved.updated === updated &&
+    JSON.stringify(saved.players) === JSON.stringify(players)
+  ) {
+    console.log(`Week ${latest.week} values already saved - nothing to write.`);
+    return;
+  }
+
   const out = {
     season: latest.year,
     week: latest.week,
